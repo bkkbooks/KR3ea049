@@ -17,9 +17,9 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 0, filename: KR3ea049_000.yaml, hash: 'sha256:8c2df500972dab86fbfa21d7b16297f01c56be64709a8b6a1214808c1eb9599e'}
+  - {seq: 0, filename: KR3ea049_000.yaml, hash: 'sha256:f6ea8fbff7e39e8cde8e383c4cc5634b0251324d50350d75b39c84b4b5944844'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3ea049_000.markers.yaml, hash: 'sha256:c11133b1e151adc0173ac094de73f538bf6c2465f7ab4e8ba73f8b300da286a1'}
+  - {seq: 0, role: markers, filename: assets/KR3ea049_000.markers.yaml, hash: 'sha256:6d11e4ede8fbde3af15ead060fd61abce45e9490b1b7de87400ce8a349c74b55'}
 table_of_contents:
 - ref:
     seq: 0
@@ -1211,7 +1211,4 @@ table_of_contents:
   label: 附素問遺篇道藏本
   type: section
   level: 2
-hash: sha256:5b2ccf4a962cfc7fa7cb7885ccfe1ac34f17b51a20d834c487e875a26c40913d
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:5632d251cb5fa95e114a5df921c263a66e9e1621b62f1ab03106f91fe251bccd
