@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR3ea049/v1
 canonical_location: https://kanripo.org/bkk/KR3ea049/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 內經難字音義
   identifiers:
@@ -17,9 +17,9 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 0, filename: KR3ea049_000.yaml, hash: 'sha256:f6ea8fbff7e39e8cde8e383c4cc5634b0251324d50350d75b39c84b4b5944844'}
+  - {seq: 0, filename: KR3ea049_000.yaml, hash: 'sha256:bea12d7d5910e404b76d523de02d7589a1e186e298954948b51b9ac6988cca5e'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3ea049_000.markers.yaml, hash: 'sha256:6d11e4ede8fbde3af15ead060fd61abce45e9490b1b7de87400ce8a349c74b55'}
+  - {seq: 0, role: markers, filename: assets/KR3ea049_000.markers.yaml, hash: 'sha256:18aa950213aa7ea75fc2aacde21d95e10380a733d458dc8f26e7350f071b9291'}
 table_of_contents:
 - ref:
     seq: 0
@@ -1211,4 +1211,7 @@ table_of_contents:
   label: 附素問遺篇道藏本
   type: section
   level: 2
-hash: sha256:5632d251cb5fa95e114a5df921c263a66e9e1621b62f1ab03106f91fe251bccd
+hash: sha256:377519b783750bc3300e3e9510b65d68b70f7ecaa19744aec3bfcb1418eb2bf3
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
